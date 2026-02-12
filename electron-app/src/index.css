@@ -1,0 +1,6 @@
+/* Default Vite stillerini siliyoruz ki bizim tasarımımızı bozmasın */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
